@@ -643,16 +643,16 @@ A license has not yet been specified for this repository. All rights are reserve
 ## 📸 Screenshots
 
 ### 🏠 Homepage
-![EchoBridge Homepage](screenshot/homepage.png)
+<img src="frontend/screenshot/homepage.png" width="100%" />
 
 ### 📝 Complaint Submission
-![Complaint Submission](screenshot/complaints.png)
+<img src="frontend/screenshot/complaints.png" width="100%" />
 
 ### 📊 Admin Dashboard
-![Admin Dashboard](screenshot/dashboard.jpeg)
+<img src="frontend/screenshot/dashboard.jpeg" width="100%" />
 
 ### 👨‍💼 Admin Panel
-![Admin Panel](screenshot/admin.jpeg)
+<img src="frontend/screenshot/admin.jpeg" width="100%" />
 
 ### 🔍 Complaint Tracking
-![Complaint Tracking](screenshot/trackcomplaints.png)
+<img src="frontend/screenshot/trackcomplaints.png" width="100%" />
