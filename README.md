@@ -482,8 +482,8 @@ EchoBridge exposes REST APIs through its FastAPI backend.
 
 FastAPI provides interactive API documentation when the backend is running:
 
-- Swagger UI: `http://https://echobridge-z5yd.onrender.com/docs`
-- API base URL: `http://https://echobridge-z5yd.onrender.com`
+- Swagger UI: `https://echobridge-z5yd.onrender.com/docs`
+- API base URL: `https://echobridge-z5yd.onrender.com`
 
 ---
 
@@ -525,13 +525,13 @@ uvicorn main:app --reload
 The backend will be available at:
 
 ```text
-http://https://echobridge-z5yd.onrender.com
+https://echobridge-z5yd.onrender.com
 ```
 
 API documentation:
 
 ```text
-http://https://echobridge-z5yd.onrender.com/docs
+https://echobridge-z5yd.onrender.com/docs
 ```
 
 ### Step 3 — Setup the frontend
