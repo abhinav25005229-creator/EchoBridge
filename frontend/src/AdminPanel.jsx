@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./AdminPanel.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "http://https://echobridge-z5yd.onrender.com";
 
 function nextStatus(status) {
   if (status === "Submitted") return "Assigned";
