@@ -642,27 +642,17 @@ A license has not yet been specified for this repository. All rights are reserve
 </p>
 ## 📸 Screenshots
 
-### 🏠 Home Page
-The main landing page of EchoBridge.
+### 🏠 Homepage
+![EchoBridge Homepage](screenshot/homepage.png)
 
-![Home Page](screenshots/homepage.png)
-
-### 📝 Complaint Reporting
-Citizens can submit complaints with descriptions, categories, and location details.
-
-![Complaint Reporting](screenshots/complaint-report.png)
-
-### 🔍 Complaint Tracking
-Track complaint status using a unique ticket ID.
-
-![Complaint Tracking](screenshots/complaint-tracking.png)
+### 📝 Complaint Submission
+![Complaint Submission](screenshot/complaints.png)
 
 ### 📊 Admin Dashboard
-Monitor complaints, statistics, and manage complaint statuses.
+![Admin Dashboard](screenshot/dashboard.jpeg)
 
-![Admin Dashboard](screenshots/admin-dashboard.png)
+### 👨‍💼 Admin Panel
+![Admin Panel](screenshot/admin.jpeg)
 
-### 🚨 Incident Management
-Automatically group similar complaints into incidents and identify recurring civic problems.
-
-![Incident Management](screenshots/incident-management.png)
+### 🔍 Complaint Tracking
+![Complaint Tracking](screenshot/trackcomplaints.png)
