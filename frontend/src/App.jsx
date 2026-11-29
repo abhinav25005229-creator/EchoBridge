@@ -399,7 +399,7 @@ async function analyzeComplaint(text) {
 
     // Step 4: Try backend analysis
     const response = await fetch(
-      "http://localhost:8000/api/understand",
+      "https://echobridge-z5yd.onrender.com/api/understand",
       {
         method: "POST",
         headers: {
@@ -561,7 +561,7 @@ recognition.onresult = (event) => {
 async function linkTicketToIncident(ticketId) {
   try {
     const response = await fetch(
-      `http://localhost:8000/api/incidents/link/${encodeURIComponent(ticketId)}`,
+      `https://echobridge-z5yd.onrender.com/api/incidents/link/${encodeURIComponent(ticketId)}`,
       {
         method: "POST",
       }
@@ -610,7 +610,7 @@ async function createTicket() {
   setIncidentResult(null);
 
   try {
-    const response = await fetch("http://localhost:8000/api/complaints", {
+    const response = await fetch("https://echobridge-z5yd.onrender.com/api/complaints", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -676,7 +676,7 @@ async function findTicket() {
 
   try {
     const response = await fetch(
-      `http://localhost:8000/api/complaints/${encodeURIComponent(trackId.trim())}`
+      `https://echobridge-z5yd.onrender.com/api/complaints/${encodeURIComponent(trackId.trim())}`
     );
 
     const data = await response.json();
