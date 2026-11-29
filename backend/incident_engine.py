@@ -4,11 +4,13 @@ import re
 import uuid
 from datetime import datetime
 
-DB_PATH = "echobridge.db"
+from db_config import DB_PATH
+
+
 
 
 def connect():
-    return sqlite3.connect(DB_PATH)
+    return sqlite3.connect(str(DB_PATH))
 
 
 def normalize_location(location):

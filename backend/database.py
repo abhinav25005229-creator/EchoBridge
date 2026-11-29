@@ -1,10 +1,10 @@
 
 import sqlite3
-from pathlib import Path
 from datetime import datetime
 
-BASE_DIR = Path(__file__).resolve().parent
-DB_PATH = BASE_DIR / "echobridge.db"
+from db_config import DB_PATH
+
+
 
 
 def get_connection():

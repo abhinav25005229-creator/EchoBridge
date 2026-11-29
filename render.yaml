@@ -1,0 +1,25 @@
+
+services:
+  - type: web
+    name: echobridge-api
+    runtime: python
+    plan: starter
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_BASE_URL
+        sync: false
+      - key: AI_MODEL
+        sync: false
+
+    disk:
+      name: echobridge-storage
+      mountPath: /var/data
+      sizeGB: 1
