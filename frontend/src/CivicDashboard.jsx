@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import CivicMap from "./CivicMap";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://echobridge-z5yd.onrender.com";
 
 export default function CivicDashboard({ onBack }) {
   const [complaints, setComplaints] = useState([]);

@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import "./TrackComplaint.css";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://echobridge-z5yd.onrender.com";
 
 const statusSteps = [
   "Submitted",
