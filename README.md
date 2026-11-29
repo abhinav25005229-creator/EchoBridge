@@ -640,3 +640,29 @@ A license has not yet been specified for this repository. All rights are reserve
   <b>EchoBridge — Turning individual complaints into collective visibility.</b><br/>
   Built with the goal of making every citizen report count.
 </p>
+## 📸 Screenshots
+
+### 🏠 Home Page
+The main landing page of EchoBridge.
+
+![Home Page](screenshots/homepage.png)
+
+### 📝 Complaint Reporting
+Citizens can submit complaints with descriptions, categories, and location details.
+
+![Complaint Reporting](screenshots/complaint-report.png)
+
+### 🔍 Complaint Tracking
+Track complaint status using a unique ticket ID.
+
+![Complaint Tracking](screenshots/complaint-tracking.png)
+
+### 📊 Admin Dashboard
+Monitor complaints, statistics, and manage complaint statuses.
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 🚨 Incident Management
+Automatically group similar complaints into incidents and identify recurring civic problems.
+
+![Incident Management](screenshots/incident-management.png)
